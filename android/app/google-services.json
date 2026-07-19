@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "297342958276",
+    "project_id": "agro-guardian-5e45d",
+    "storage_bucket": "agro-guardian-5e45d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297342958276:android:b6eb84eb50fb27f5bd2791",
+        "android_client_info": {
+          "package_name": "agro.guard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCET_5w2s2NfCgNPcjDgUOKq-vtfAHyamU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297342958276:android:5152f6dda75b8fe7bd2791",
+        "android_client_info": {
+          "package_name": "com.example.agro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCET_5w2s2NfCgNPcjDgUOKq-vtfAHyamU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
